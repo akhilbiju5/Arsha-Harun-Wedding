@@ -30,6 +30,12 @@ const weddingDetails = {
       muhurthamStart: "11:15",
       muhurthamEnd: "12:15",
     },
+      reception: {
+      title: "Reception",
+      date: `${year}-12-27`,
+      start: "16:00", // 4:00 PM
+      end: "21:00",   // 9:00 PM
+    },
   },
 
   // Countdown target = start of the muhurtham window, in the zone below.
