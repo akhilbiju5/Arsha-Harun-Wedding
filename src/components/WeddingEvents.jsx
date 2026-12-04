@@ -64,6 +64,7 @@ export default function WeddingEvents() {
               weekday={r.weekday} day={r.day} month={r.month} year={r.year}
               timeLabel="Time"
               timeText={`${formatTime(reception.start)} – ${formatTime(reception.end)}`}
+              note="At Bride's  Residence"
               delay={100}
               direction="up"
             />
