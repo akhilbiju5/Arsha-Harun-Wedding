@@ -11,8 +11,8 @@ const year = 2026;
 const yearConfirmed = false;
 
 const weddingDetails = {
-  brideName: "[Dr Arsha Vinod]",
-  groomName: "[Harun Haridas]",
+  brideName: "[Arsha ]",
+  groomName: "[Harun ]",
   couplePhoto, // from src/assets/couple-photo.*
 
   year,
