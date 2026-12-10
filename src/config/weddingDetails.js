@@ -58,7 +58,7 @@ const weddingDetails = {
     },
     groom: {
       title: "Groom’s Family",
-      names: "Haridas & Nisha Haridas",
+      names: "Mr. Haridas & Mrs. Nisha Haridas",
       addressLines: ["Sreehari Bhavan", "Vazhakkal, Thillenkery"],
       // phone: "94473 71836",
     },
