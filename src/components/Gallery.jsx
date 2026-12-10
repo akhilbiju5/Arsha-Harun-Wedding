@@ -4,7 +4,7 @@ import { prefersReducedMotion } from "../config/dateUtils.js";
 import Reveal from "./Reveal.jsx";
 import { GoldDivider } from "./Decor.jsx";
 import Petals from "./Petals.jsx";
-const SLIDE_MS = 6000;
+const SLIDE_MS = 5000;
 
 export default function Gallery() {
   const photos = galleryPhotos;

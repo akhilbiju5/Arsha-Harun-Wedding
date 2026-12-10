@@ -1,9 +1,10 @@
 import weddingDetails from "../config/weddingDetails.js";
+import { formatLongDate } from "../config/dateUtils.js";
 import { CornerFlourish } from "./Decor.jsx";
 
 // stage: "closed" | "opening" | "revealing"  (the parent removes this screen afterwards)
 export default function InvitationOpening({ stage, onOpen }) {
-  const { brideName, groomName } = weddingDetails;
+  const { brideName, groomName, events } = weddingDetails;
   const isClosed = stage === "closed";
 
   return (
@@ -22,7 +23,9 @@ export default function InvitationOpening({ stage, onOpen }) {
             <span className="card-names">
               {brideName} <em>&amp;</em> {groomName}
             </span>
-            <span className="card-line">to celebrate our wedding</span>
+            <span className="card-line">to celebrate our wedding </span>
+            <span className="card-line">on</span>
+            <span className="card-date">{formatLongDate(events.wedding.date)}</span>
           </div>
 
           <div className="env-front" />
@@ -38,6 +41,7 @@ export default function InvitationOpening({ stage, onOpen }) {
           Open Invitation
         </button>
         <p className="opening-hint">Tap the button to open</p>
+        <p className="opening-love">With love, from both our families.</p>
       </div>
     </div>
   );

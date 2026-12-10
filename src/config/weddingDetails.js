@@ -1,4 +1,4 @@
-import { couplePhoto } from "./assets.js";
+import { couplePhoto, invitationCard } from "./assets.js";
 
 // ─────────────────────────────────────────────────────────────
 //  EDIT YOUR WEDDING DETAILS HERE — this is the only file you
@@ -11,8 +11,8 @@ const year = 2026;
 const yearConfirmed = false;
 
 const weddingDetails = {
-  brideName: "[Arsha ]",
-  groomName: "[Harun ]",
+  brideName: "Arsha ",
+  groomName: "Harun ",
   couplePhoto, // from src/assets/couple-photo.*
 
   year,
@@ -46,6 +46,25 @@ const weddingDetails = {
   venueAddressLines: ["Koothali, Perambra", "Kozhikode, Kerala"],
   venueMapQuery: "Koothali, Perambra, Kozhikode, Kerala", // used for the map and buttons
   venueMapsUrl: "https://www.google.com/maps/place/11%C2%B034'45.3%22N+75%C2%B046'24.9%22E/@11.5870236,75.759724,14.1z/data=!4m4!3m3!8m2!3d11.5792456!4d75.7735901?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D", // optional: paste the exact Google Maps share link here
+
+    invitationCard, // from src/assets/invitation-card.*
+
+  families: {
+    bride: {
+      title: "Bride’s Family",
+      names: "Mr. Vinod & Mrs. Bindu Vinod",
+      addressLines: ["Arsha (H)", "Koothali, Perambra"],
+      phone: "7907757188",
+    },
+    groom: {
+      title: "Groom’s Family",
+      names: "Haridas & Nisha Haridas",
+      addressLines: ["Sreehari Bhavan", "Vazhakkal, Thillenkery"],
+      // phone: "94473 71836",
+    },
+    complimentsFrom: "Ananya",
+  },
 };
+
 
 export default weddingDetails;
